@@ -1,0 +1,1 @@
+"""Generated CLI tool package."""

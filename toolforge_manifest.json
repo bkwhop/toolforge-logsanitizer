@@ -1,0 +1,8 @@
+{
+  "title": "LogSanitizer CLI \u2014 PII Detector for JSON/CSV/NDJSON Logs",
+  "slug": "logsanitizer-cli-pii-detector-for-json-csv-ndjson-logs",
+  "tool_type": "cli_tool",
+  "version": "v1.0.0",
+  "projected_mrr": 34075.0,
+  "pricing_model": "Free: $0 (basic detectors, JSON/text reports, local scans, community support). Pro: $49/seat/month or $39/seat/month billed annually (CI/SARIF/HTML reports, policy/redaction controls, baselines, priority email support). Team: $499/month includes 10 seats (then $39 per additional seat/month), or $4,788/year billed annually; includes policy packs, multi-project baselines, SOC2/GDPR export templates, role-based config, email support with 2-business-day SLA. Enterprise: from $2,000/month (annual only) for up to 50 seats, volume pricing available; includes SSO/SAML, custom detectors/rule packs, air-gapped/offline updates, dedicated support with 1-business-day SLA and security review assistance."
+}
