@@ -63,3 +63,21 @@
             - Strategy: Subscription per seat or per team. Free tier for small datasets, Pro with CI/SARIF/HTML reporting and redaction policies, Team with policy packs, baseline comparisons, and SOC 2/GDPR export templates. Annual discounts for startups.
             - Pricing: Free: $0 (basic detectors, JSON/text reports, local scans, community support). Pro: $49/seat/month or $39/seat/month billed annually (CI/SARIF/HTML reports, policy/redaction controls, baselines, priority email support). Team: $499/month includes 10 seats (then $39 per additional seat/month), or $4,788/year billed annually; includes policy packs, multi-project baselines, SOC2/GDPR export templates, role-based config, email support with 2-business-day SLA. Enterprise: from $2,000/month (annual only) for up to 50 seats, volume pricing available; includes SSO/SAML, custom detectors/rule packs, air-gapped/offline updates, dedicated support with 1-business-day SLA and security review assistance.
             - Projected MRR: $34,075
+
+
+## Get Pro Version
+This MIT release is free to use and modify. If you want hosted workflows, team features, or premium automation, create a paid upgrade path and link it here.
+
+- Suggested Gumroad product: `LogSanitizer  — PII Detector - Engineering Teams Frequently Discover Toolkit Pro`
+- Suggested pricing: `Free MIT core | One-time Pro license: $49 | Optional maintenance or automation subscription: $12/month`
+- Gumroad: `https://gumroad.com/l/your-product`
+- Stripe checkout: `https://buy.stripe.com/your-link`
+- Pro features: see `PRO_FEATURES.md`
+
+
+## Free vs Pro
+The MIT license applies to the free core in this repository.
+
+- Free core: the local workflow, starter functionality, and public documentation.
+- Pro tier: commercial add-ons such as premium automation, advanced exports, premium templates, policy packs, team workflows, or hosted services.
+- To unlock Pro, ask the buyer to purchase access and add `TOOLFORGE_ENABLE_PRO=true` or a valid `TOOLFORGE_PRO_LICENSE_KEY`.
